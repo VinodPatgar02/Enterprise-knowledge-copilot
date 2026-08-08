@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knowledge Copilot</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+  <aside><div class="brand"><span>✦</span> Knowledge<br>Copilot</div><nav><a class="active">⌂ Overview</a><a href="#ask">◈ Ask knowledge</a><a href="#documents">▣ Documents</a><a href="#audit">◷ Audit trail</a></nav><div class="profile"><div class="avatar">VR</div><div><b>Vinod R.</b><small>employee · acme</small></div></div></aside>
+  <main>
+    <header><div><p class="eyebrow">ENTERPRISE RAG PLATFORM</p><h1>Knowledge you can trust.</h1><p class="sub">Grounded answers with policy-aware access and full evidence.</p></div><div id="azureBadge" class="badge">Checking AI status…</div></header>
+    <section class="metrics" id="metrics"><div class="metric"><span>Authorized documents</span><strong>—</strong></div><div class="metric"><span>Ready for retrieval</span><strong>—</strong></div><div class="metric"><span>Indexed passages</span><strong>—</strong></div><div class="metric"><span>Queries logged</span><strong>—</strong></div></section>
+    <section id="ask" class="panel ask"><div class="section-head"><div><p class="eyebrow">ASK KNOWLEDGE</p><h2>What would you like to know?</h2></div><span class="safe">● Protected retrieval</span></div><form id="queryForm"><textarea id="query" required minlength="3" placeholder="Ask a question about an authorized policy, BRD, or SOP…"></textarea><div class="form-bottom"><span>Results are access-filtered and citation-backed.</span><button>Ask Copilot <span>→</span></button></div></form><div id="answer" class="answer hidden"></div></section>
+    <section class="two-col"><div id="documents" class="panel"><div class="section-head"><div><p class="eyebrow">KNOWLEDGE BASE</p><h2>Document control</h2></div></div><label class="upload"><input id="upload" type="file" accept=".pdf,.docx,.txt,.md"><span>↑</span><b>Upload a document</b><small>PDF, DOCX, TXT or MD · up to 25 MB</small></label><div id="documentsList" class="list"></div></div><div id="audit" class="panel"><p class="eyebrow">GOVERNANCE</p><h2>Trust Center</h2><div class="trust"><div><span>Access enforcement</span><b>Active</b></div><div><span>Prompt-injection guard</span><b>Active</b></div><div><span>Evidence requirement</span><b>Active</b></div></div><h3>Recent activity</h3><div id="activity" class="list"></div></div></section>
+  </main><script src="/static/app.js"></script>
+</body></html>
